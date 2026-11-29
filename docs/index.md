@@ -32,6 +32,24 @@ On a smaller screen, select **☰ Topics** to open the documentation menu.
   <a class="task-card" href="materials/"><strong>4. Open materials</strong><span>Recognize public and private content.</span></a>
 </div>
 
+## Watch the walkthrough
+
+New to schoolboard.net? Start with **First Steps** to change your temporary password. Choose **Working with an Agenda** to go straight to signing in, finding a meeting, and opening its materials.
+
+<div class="board-training" data-board-training>
+  <nav class="board-training-chapters" aria-label="Video chapters">
+    <a href="/training/board-member-quick-start/?chapter=first-steps#player" data-chapter="first-steps">First Steps <span>(0:00)</span></a>
+    <a href="/training/board-member-quick-start/?chapter=agenda#player" data-chapter="agenda">Working with an Agenda <span>(0:56)</span></a>
+  </nav>
+  <video id="player" controls playsinline preload="metadata" width="1920" height="1080"
+         poster="/training/assets/board-member-quick-start.jpg" aria-label="Board Member Quick Start">
+    <source src="/training/assets/board-member-quick-start.mp4" type="video/mp4">
+  </video>
+</div>
+<script src="/training/board-member-quick-start/chapters.js" defer></script>
+
+[Read the transcript](/training/board-member-quick-start/#transcript).
+
 ## Five-minute workflow
 
 1. Open the district's schoolboard.net site.

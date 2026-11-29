@@ -16,6 +16,8 @@ tableWrap: true
 
 Sign in with your assigned account to view Board-only materials authorized for you.
 
+[Watch First Steps](/board-members/?chapter=first-steps#watch-the-walkthrough) to see how to change a temporary password or request a reset link.
+
 ## Sign in
 
 1. Open the district's schoolboard.net home page.

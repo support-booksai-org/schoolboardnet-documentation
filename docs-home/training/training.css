@@ -101,3 +101,34 @@ footer p { margin: 0; }
 @media (max-width: 42rem) {
   .video-card { grid-template-columns: 1fr; }
 }
+
+.board-training { margin: 1rem 0; }
+.board-training video {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: #142e24;
+}
+.board-training-chapters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .55rem;
+  margin: 0 0 .75rem;
+}
+.board-training-chapters a {
+  display: inline-block;
+  padding: .3em .65em;
+  border: 1px solid #54816a;
+  border-radius: .35rem;
+  color: #174f2d;
+  background: white;
+  font-weight: 650;
+  text-decoration: underline;
+  text-underline-offset: .16em;
+}
+.board-training-chapters a:focus-visible {
+  outline: 3px solid #23713f;
+  outline-offset: 3px;
+}

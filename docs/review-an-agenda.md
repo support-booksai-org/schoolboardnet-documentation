@@ -16,6 +16,8 @@ tableWrap: true
 
 Accordion headings let you open only the sections you need while keeping your place in a long meeting agenda.
 
+[Watch Working with an Agenda](/board-members/?chapter=agenda#watch-the-walkthrough) to see how to find a meeting, expand a section, and open supporting materials.
+
 ## Open and close sections
 
 1. Select a section heading to expand it.

@@ -1,13 +1,13 @@
-# Schoolboard.net documentation update
+# Board Member Quick Start training update
 
-Copy the contents of this folder into the root of the `schoolboardnet-docs` repository. The package was prepared against commit `4398f37`. If any of the affected files have newer changes, merge the training edits into those files.
+Copy the contents of this folder into the root of the `schoolboardnet-docs` repository, preserving the paths. The update was prepared against commit `c28264c`. If any of the affected files have newer edits, merge the training changes into those files.
 
-- `docs-home/index.html` links to the training video library.
-- `docs-home/training/` contains the library, a watch page with a transcript, the captioned MP4, and its poster.
-- `docs-accordion-agenda/` includes updates to the guide home, Quick Start, and template instructions.
-- `docs-group-admin/agendas.md` adds a link from the Group Administrator guide.
-- `mkdocs-accordion-agenda.yml` links to the training library from the Agenda Guide navigation.
+The Board Member Quick Start embeds the approved video under **Watch the walkthrough**. Its chapter links play **First Steps** at 0:00 or **Working with an Agenda** at 0:56. The sign-in, agenda review, and materials pages link to the relevant chapter. The Training videos library lists the video and links to its watch page and transcript.
 
-Use the existing documentation Netlify build. It copies `docs-home/` into the published output alongside the generated guides. After publishing, verify that the [training library](https://docs.schoolboard.net/training/) opens and that [Create an Accordion Agenda](https://docs.schoolboard.net/training/create-an-accordion-agenda/) plays.
+Commit and push to the documentation repository’s `main` branch. The existing Netlify build generates the Board Member Guide and publishes the files under `docs-home/`.
 
-For future videos, add a library entry with the title, audience, runtime, and a short description. Give each video its own watch page with captions, a transcript, and links to related written instructions. Link to that page from the relevant guide sections.
+After deployment, verify the following in Dia and at a narrow window width.
+
+1. Open the [Board Member Quick Start walkthrough](https://docs.schoolboard.net/board-members/#watch-the-walkthrough). Click both chapter links and confirm playback starts at the chosen point.
+2. Click **Read the transcript** beneath the embedded player and confirm that the transcript section opens.
+3. Open the [Training videos library](https://docs.schoolboard.net/training/) and select **Board Member Quick Start**.

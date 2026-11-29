@@ -16,6 +16,8 @@ tableWrap: true
 
 An agenda can contain files and expandable HTML. Public items are available without sign-in; private items require an authorized account.
 
+[Watch Working with an Agenda](/board-members/?chapter=agenda#watch-the-walkthrough) for a demonstration of opening a PDF and reading an expandable HTML attachment.
+
 ## Recognize the four material types
 
 | SB-BRD-011 callout | Material type | Who can see it |
