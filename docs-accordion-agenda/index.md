@@ -23,7 +23,16 @@ Reviewers can see the suite's [current status, review priorities, and next steps
 
 ## Watch the walkthrough
 
-[Create an Accordion Agenda (4:22)](https://docs.schoolboard.net/training/create-an-accordion-agenda/) follows a regular Board meeting from cloning an approved template to checking the public agenda while signed out. The video has English captions and a transcript.
+Follow a regular Board meeting from cloning an approved template to checking the public agenda while signed out. The video runs 4:22 and includes English captions.
+
+<video controls playsinline preload="none" width="1920" height="1080"
+       style="display: block; max-width: 100%; height: auto; aspect-ratio: 16 / 9;"
+       poster="../training/assets/create-an-accordion-agenda.jpg"
+       aria-label="Create an Accordion Agenda walkthrough">
+  <source src="../training/assets/create-an-accordion-agenda.mp4" type="video/mp4">
+</video>
+
+[Open the video and transcript](https://docs.schoolboard.net/training/create-an-accordion-agenda/).
 
 ## Recommended workflow
 
