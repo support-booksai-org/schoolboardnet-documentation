@@ -1,6 +1,6 @@
 # Accordion Agenda Quick Start
 
-Use this one-page workflow for normal meeting preparation.
+Use this one-page workflow for normal meeting preparation. [Watch Create an Accordion Agenda (4:22)](https://docs.schoolboard.net/training/create-an-accordion-agenda/) to see the steps on screen.
 
 ## 1. Clone
 

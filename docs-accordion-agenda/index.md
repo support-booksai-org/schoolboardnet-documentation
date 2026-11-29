@@ -21,6 +21,10 @@ Reviewers can see the suite's [current status, review priorities, and next steps
 
 **Recommended starting point:** Use an approved reusable template and work in Draft Mode until review is complete.
 
+## Watch the walkthrough
+
+[Create an Accordion Agenda (4:22)](https://docs.schoolboard.net/training/create-an-accordion-agenda/) follows a regular Board meeting from cloning an approved template to checking the public agenda while signed out. The video has English captions and a transcript.
+
 ## Recommended workflow
 
 1. Open **Drafts & Templates**.

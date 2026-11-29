@@ -29,6 +29,7 @@ theme:
 
 nav:
   - Quick Start: index.md
+  - Training Videos: https://docs.schoolboard.net/training/
   - Conventions used in this guide: conventions.md
   - Work safely in Draft Mode: draft-mode.md
   - Templates and cloning: templates-cloning.md

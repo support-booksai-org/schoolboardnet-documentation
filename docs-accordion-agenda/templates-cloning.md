@@ -39,6 +39,8 @@ Most districts maintain a separate master template for each recurring meeting ty
 
 ## Find the correct template
 
+[Watch Create an Accordion Agenda (4:22)](https://docs.schoolboard.net/training/create-an-accordion-agenda/). The template walkthrough starts at 0:14.
+
 Open **Drafts & Templates** from the group home page. The list sorts by meeting date in reverse order, newest first.
 
 - Current drafts appear near the top.

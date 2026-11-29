@@ -7,7 +7,7 @@ version: "1.1.005"
 
 A Group Administrator may create and update agendas for an assigned group and add the approved files that support each agenda item. District Administrators can perform the same agenda actions.
 
-For the shared step-by-step workflow, open the [Accordion Agenda Guide](https://docs.schoolboard.net/accordion-agenda/).
+For the shared step-by-step workflow, open the [Accordion Agenda Guide](https://docs.schoolboard.net/accordion-agenda/). [Watch Create an Accordion Agenda (4:22)](https://docs.schoolboard.net/training/create-an-accordion-agenda/) to see how to clone a template, build the agenda, and publish it.
 
 Before opening an agenda for editing, review [Edit locks and safe agenda editing](edit-locks.md). Saving is the recommended way to preserve changes and release the edit lock.
 
