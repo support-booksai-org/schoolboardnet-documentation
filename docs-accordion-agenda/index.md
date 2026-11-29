@@ -32,7 +32,7 @@ Follow a regular Board meeting from cloning an approved template to checking the
   <source src="../training/assets/create-an-accordion-agenda.mp4" type="video/mp4">
 </video>
 
-[Open the video and transcript](https://docs.schoolboard.net/training/create-an-accordion-agenda/).
+[Read the transcript](https://docs.schoolboard.net/training/create-an-accordion-agenda/#transcript).
 
 ## Recommended workflow
 

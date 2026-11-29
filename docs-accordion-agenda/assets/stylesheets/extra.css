@@ -276,6 +276,8 @@ pre code { padding: 0; background: transparent; }
     width: 10.75rem;
     height: calc(100vh - 2.4rem);
     padding: 1.2rem 0;
+    /* Keep the tablet sidebar from intercepting clicks in the guide. */
+    overflow: clip;
     background: transparent;
     transform: none;
     transition: none;
