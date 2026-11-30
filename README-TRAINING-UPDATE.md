@@ -1,13 +1,11 @@
-# Board Member Quick Start training update
+# Public Quick Start training update
 
-Copy the contents of this folder into the root of the `schoolboardnet-docs` repository, preserving the paths. The update was prepared against commit `c28264c`. If any of the affected files have newer edits, merge the training changes into those files.
+Copy the contents of this folder into the root of the `schoolboardnet-docs` repository, preserving the paths. The package was prepared against commit `ead667e`, which includes the Board Member video. If any of the affected files have newer changes, merge the training edits into those files.
 
-The Board Member Quick Start embeds the approved video under **Watch the walkthrough**. Its chapter links play **First Steps** at 0:00 or **Working with an Agenda** at 0:56. The sign-in, agenda review, and materials pages link to the relevant chapter. The Training videos library lists the video and links to its watch page and transcript.
+- `docs-public/index.md` adds an embedded video under **Watch the walkthrough**. Select **Sign up for Notifications** at 0:00 or **How to use the agenda** at 1:01.
+- `docs-public/notifications.md`, `meetings.md`, and `agendas-materials.md` link to the relevant chapter. The Public User Guide stylesheet includes the sidebar fix for the tablet-width layout used in Dia.
+- `docs-home/training/` adds the Public Quick Start to the existing library, along with a watch page, transcript, approved captioned MP4, and poster.
 
-Commit and push to the documentation repository’s `main` branch. The existing Netlify build generates the Board Member Guide and publishes the files under `docs-home/`.
+Commit and push to the documentation repository’s `main` branch. The existing Netlify build generates the Public User Guide and publishes the files in `docs-home/`.
 
-After deployment, verify the following in Dia and at a narrow window width.
-
-1. Open the [Board Member Quick Start walkthrough](https://docs.schoolboard.net/board-members/#watch-the-walkthrough). Click both chapter links and confirm playback starts at the chosen point.
-2. Click **Read the transcript** beneath the embedded player and confirm that the transcript section opens.
-3. Open the [Training videos library](https://docs.schoolboard.net/training/) and select **Board Member Quick Start**.
+After deployment, open the [Public Quick Start walkthrough](https://docs.schoolboard.net/public/#watch-the-walkthrough) in Dia. Confirm that each chapter plays in the guide and **Read the transcript** opens the transcript. Then open the [Training videos library](https://docs.schoolboard.net/training/) and select **Public Quick Start**.

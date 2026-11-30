@@ -5,6 +5,8 @@ description: Expand agenda sections and open public files or accessible HTML.
 
 # Agendas and public materials
 
+[Watch How to use the agenda](/public/?chapter=agenda#watch-the-walkthrough) to see how to expand an agenda section and open public materials.
+
 1. Confirm the meeting title and date.
 2. Select an agenda heading to expand it.
 3. Read the agenda item, motion, table, or list.

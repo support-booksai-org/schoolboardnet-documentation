@@ -40,6 +40,24 @@ On a smaller screen, select **☰ Topics** to open the documentation menu.
 
 </div>
 
+## Watch the walkthrough
+
+Choose **Sign up for Notifications** to subscribe to district updates, or **How to use the agenda** to find a public meeting and open its materials.
+
+<div class="board-training" data-board-training>
+  <nav class="board-training-chapters" aria-label="Video chapters">
+    <a href="/training/public-quick-start/?chapter=notifications#player" data-chapter="notifications">Sign up for Notifications <span>(0:00)</span></a>
+    <a href="/training/public-quick-start/?chapter=agenda#player" data-chapter="agenda">How to use the agenda <span>(1:01)</span></a>
+  </nav>
+  <video id="player" controls playsinline preload="metadata" width="1920" height="1080"
+         poster="/training/assets/public-quick-start.jpg" aria-label="Public Quick Start">
+    <source src="/training/assets/public-quick-start.mp4" type="video/mp4">
+  </video>
+</div>
+<script src="/training/public-quick-start/chapters.js" defer></script>
+
+[Read the transcript](/training/public-quick-start/#transcript).
+
 ## Five-minute workflow
 
 1. Open the district's schoolboard.net site.

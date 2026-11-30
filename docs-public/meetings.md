@@ -5,6 +5,8 @@ description: Locate upcoming and past Board or committee meetings.
 
 # Find a meeting
 
+[Watch How to use the agenda](/public/?chapter=agenda#watch-the-walkthrough) to see how to find and open the right meeting.
+
 1. Open the district's schoolboard.net home page.
 2. Look under **Upcoming Events** for a future meeting.
 3. Look under **Past Events** for an earlier meeting.

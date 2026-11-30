@@ -2,6 +2,8 @@
 
 Public notifications let you know when district site content is published or updated. The live district site remains the current source of information.
 
+[Watch Sign up for Notifications](/public/?chapter=notifications#watch-the-walkthrough) to see how to subscribe and activate your email updates.
+
 ## Open the subscription form
 
 From the district home page, select **Click here to sign Up for Notifications**.
